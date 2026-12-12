@@ -312,7 +312,7 @@ with tab1:
     with col_opt2:
         animate_flow = st.checkbox("Hiệu ứng dòng chảy động", value=True)
     with col_opt1:
-        st.caption("Mô phỏng vector mặt cắt dọc đập tràn thực dụng WES, bể tiêu năng hữu hạn, khối xoáy cuộn nước nhảy và xói ngầm chân khay.")
+        st.caption("Mô phỏng mặt cắt dọc đập tràn thực dụng WES, bể tiêu năng hữu hạn, khối xoáy cuộn nước nhảy và xói ngầm chân khay.")
 
     svg_html = render_weir_svg(params, res, animate=animate_flow)
     st.markdown(svg_html, unsafe_allow_html=True)
@@ -328,7 +328,7 @@ with tab1:
             detail_msg = "Nền đá/cuội kháng xói tốt nhưng gây mài mòn mạnh bề mặt bê tông bể tiêu năng."
 
         st.error(
-            f"**CẢNH BÁO THỦY LỰC ({reg['code']}):** Nước nhảy đã bị đẩy bật ra ngoài bể tiêu năng "
+            f"**CẢNH BÁO THỦY LỰC ({reg['code']}):** Nước nhảy đã bị đẩy ra ngoài bể tiêu năng "
             f"(Lj/Lb = {res['Lj_Lb']:.2f} > 1,05; lưu tốc đáy cuối bể vđáy = {res['v_bed']:.2f} m/s). "
             f"{detail_msg}"
         )
