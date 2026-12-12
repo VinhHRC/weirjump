@@ -493,7 +493,7 @@ with tab4:
     with col_v1:
         st.subheader("Đối chiếu sai số với kết quả công bố trong Bài báo số 2")
         st.write(
-            "Bảng dưới đây tự động tính toán trạng thái tiêu năng trên toàn bộ 08 công trình đập dâng "
+            "Bảng dưới đây tự động tính toán trạng thái tiêu năng trên 08 đập dâng "
             "điển hình để kiểm chứng tính nhất quán của thuật toán:"
         )
         bench_list = []
