@@ -594,7 +594,7 @@ with tab5:
         )
 
     st.markdown("---")
-    st.markdown("#### 3. Ma trận phân định 04 vùng trạng thái vận hành theo điều kiện kép $(\\sigma_j, L_j/L_b)$")
+    st.markdown("#### 3. Ngưỡng phân chia 04 vùng trạng thái vận hành theo điều kiện kép $(\\sigma_j, L_j/L_b)$")
     df_regimes = pd.DataFrame([
         {
             "Vùng trạng thái": "Vùng I: Nước nhảy ngập",
