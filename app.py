@@ -113,7 +113,7 @@ st.markdown(f"""
         <div>
             <div class="brand-tag">SmartRiver.vn &nbsp;|&nbsp; Phòng Thí nghiệm trọng điểm Quốc gia về Động lực học sông biển (KLORCE)</div>
             <div class="main-title">PHÂN TÍCH CHUYỂN PHA NỐI TIẾP TIÊU NĂNG & MẤT ỔN ĐỊNH ĐẬP DÂNG</div>
-            <div class="sub-title">Mô hình tổng quát hóa theo điều kiện kép (σj, Lj/Lb) – Đề tài cấp Nhà nước KC08.15/21-30</div>
+            <div class="sub-title">Đề tài KHCN cấp Quốc gia KC08.15/21-30 | Chủ nhiệm: TS. Hoàng Đức Vinh</div>
         </div>
     </div>
     <div style="text-align:right; font-size:12px; color:#93C5FD;">
